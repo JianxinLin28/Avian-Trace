@@ -8,9 +8,7 @@ const HTML = `
       <p id="holiday-context"></p>
       <div id="holiday-chart" data-plot aria-busy="true" tabindex="0" role="region" aria-label="Holiday and non-holiday observation trends. Scroll horizontally on narrow screens to see every year."></div>
       <p id="coverage-note" aria-live="polite"></p>
-      <p class="holiday-patterns-page__note">Hover or focus either yearly point to see both daily averages, observation totals, and calendar-day counts. Every day belongs to exactly one group, including days with zero recorded observations.</p>
-      <p class="holiday-patterns-page__note">Holidays are distinct dates marked as actual holidays in the existing calendar. Observed-only substitute dates belong to the non-holiday group. Leap years have 366 days; other years have 365.</p>
-      <p class="holiday-patterns-page__note">These are species-category observation records, not individual birds, unique checklists, or population estimates. Unavailable or inconsistent summaries produce gaps rather than zeros. The complete-year range is 2012–2025.</p>
+      
 <div id="holiday-tooltip" class="holiday-patterns__tooltip" role="tooltip" hidden></div>
 `;
 
